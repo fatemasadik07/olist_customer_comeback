@@ -101,7 +101,7 @@ olist_customer_comeback/
 | Database & SQL | **Youssef El-Kholy** | Relational schema, data loading, and SQL analytics queries. |
 | Data Prep & EDA | **Menna Ahmed** | Data cleaning, missing-value treatment, cutoff-based labelling, feature creation, EDA, and correlation analysis. |
 | Predictive Modelling | **Fatema Sadik** | Model training and comparison, class-imbalance handling, and final evaluation. |
-| API & Testing | **(Rabab Mohamed)**[https://github.com/Rabab-Okasha] | Prediction API serving the trained model. |
+| API & Testing | **(Rabab Mohamed)[https://github.com/Rabab-Okasha]** | Prediction API serving the trained model. |
 | Dashboards & UI | **Malak Mostafa** | Multi-page dashboard, interactive charts, layout design, and overall user experience. |
 | QA & Testing | **Farah Nasser** | Data validation, leakage checks, code review, and project documentation. |
 
