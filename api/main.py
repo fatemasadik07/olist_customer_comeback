@@ -52,24 +52,7 @@ class PredictionRequest(BaseModel):
     recency: float
     total_spending: float
     avg_order_value: float
-    is_repeat_customer: float
-    cancel_rate: float
-    days_between_first_last: float
-    days_since_first_purchase: float
-    log_total_spending: float
-    log_avg_order_value: float
-
-    avg_review_score: float
-    min_review_score: float
-    low_review_share: float
-    avg_delivery_days: float
-    avg_delay_days: float
-    late_delivery_rate: float
-    avg_items_per_order: float
-    avg_freight_share: float
-    avg_installments: float
-    credit_card_share: float
-    log_avg_delivery_days: float
+    
 
 
 # --------------------------------------------------
